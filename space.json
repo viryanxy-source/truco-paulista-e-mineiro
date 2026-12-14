@@ -1,0 +1,8 @@
+{
+  "description": "A Truco Paulista and Mineiro card game for web and mobile, with solo play against bots, mixed human and bot tables, and multiplayer rooms.",
+  "entry": "client/dist/index.html",
+  "name": "Truco Paulista e Mineiro",
+  "platformVersion": 33,
+  "runtime": "typescript",
+  "slug": "truco-paulista-e-mineiro"
+}

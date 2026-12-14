@@ -1,0 +1,10 @@
+node_modules/
+app.db
+*.db
+.harness/
+.space-build/
+.space-build-cvm/
+audits/
+client/dist/
+client/dist-cvm/
+*.tsbuildinfo*
